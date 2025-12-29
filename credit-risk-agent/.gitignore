@@ -1,0 +1,14 @@
+# Environment Variables (Sensitive Data)
+.env
+.env.*
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS System Files (Optional but recommended)
+.DS_Store
+
+# Streamlit config (Optional)
+.streamlit/secrets.toml
